@@ -1,0 +1,57 @@
+<!-- ============ MODAL: dados antes do checkout (mesmo fluxo do site oficial) ============ -->
+<div class="enap-overlay" data-overlay hidden></div>
+<div role="dialog" aria-modal="true" aria-labelledby="comprar-titulo" class="enap-dialog enap-dialog-sm" id="modal-comprar" hidden>
+  <div class="flex flex-col text-left">
+    <div class="mb-4"><img alt="Logo VDE ENAP" width="100" height="28" src="/img/logo-enap-preta.svg"/></div>
+    <h2 id="comprar-titulo" class="text-xl text-text-primary font-medium m-0 p-0 leading-none">Preencha seus dados</h2>
+    <p class="enap-sel" data-selecionado></p>
+  </div>
+  <form class="space-y-6 mt-3" id="form-comprar" novalidate>
+    <div class="space-y-4">
+      <div class="flex flex-col gap-2">
+        <label class="text-[14px] text-[#18171C] font-normal" for="name">Nome completo</label>
+        <input class="enap-input" id="name" name="name" autocomplete="name" placeholder="Ex: João Silva" type="text" required/>
+      </div>
+      <div class="flex flex-col gap-2">
+        <label class="text-[14px] text-[#18171C] font-normal" for="email">E-mail</label>
+        <input class="enap-input" id="email" name="email" autocomplete="email" inputmode="email" placeholder="Digite aqui seu e-mail" type="email" required/>
+      </div>
+      <div class="flex flex-col gap-2">
+        <label class="text-[14px] text-[#18171C] font-normal" for="phone">Telefone</label>
+        <div class="flex items-center gap-3">
+          <span class="enap-ddi"><img alt="Bandeira Brasil" width="16" height="16" src="/_next/static/media/brazil.e0f17b7a.svg"/><span class="text-xs text-text-primary">+55</span></span>
+          <input class="enap-input flex-1" id="phone" name="phone" autocomplete="tel-national" inputmode="numeric" placeholder="(00) 00000-0000" type="tel" required/>
+        </div>
+      </div>
+    </div>
+    <div class="flex items-start gap-2">
+      <button type="button" role="checkbox" aria-checked="false" class="enap-check" id="aceite-termos">{{ICON_CHECK}}</button>
+      <label for="aceite-termos" class="text-xs text-[#535162]">Li e concordo com os <a href="https://metodovde.com.br/termos-de-uso" target="_blank" class="underline font-semibold">Termos de Uso</a>, inclusive quanto ao prazo de acesso do curso adquirido.</label>
+    </div>
+    <button type="submit" class="enap-continuar" disabled>Continuar {{ICON_ARROW}}</button>
+  </form>
+  <button type="button" class="enap-fechar" data-fechar aria-label="Fechar">{{ICON_X}}</button>
+</div>
+
+<!-- ============ MODAL: Saiba mais (ferramentas do Método VDE) ============ -->
+<div role="dialog" aria-modal="true" aria-labelledby="saiba-titulo" class="enap-dialog enap-dialog-lg" id="modal-saiba" hidden>
+  <div class="enap-saiba-head">
+    <img alt="Logo VDE ENAP" width="155" height="43" class="md:w-[155px] w-[120px]" src="/img/logo-enap-preta.svg"/>
+    <p id="saiba-titulo" class="text-[22px] md:text-[24px] text-text-primary font-medium leading-tight">Conheça as ferramentas do <span class="bg-gradient-to-r font-bold from-[#473D8F] to-[#B7ADFD] bg-clip-text text-transparent">Método VDE</span></p>
+  </div>
+  <div class="enap-saiba-grid">
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:monitor}}</div><div><h3>Plataforma tecnológica e intuitiva</h3><p>Para acessar todas as informações da sua preparação em um só lugar</p></div></div>
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:calendar-days}}</div><div><h3>Cronograma base Inteligente</h3><p>Que indica exatamente o que deve ser feito a cada dia</p></div></div>
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:notebook-text}}</div><div><h3>Teoria Sistematizada</h3><p>Material para estudar, com profundidade, os temas mais cobrados</p></div></div>
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:book-marked}}</div><div><h3>Caderno de Leis &amp; Informativos</h3><p>Material comentado com incidência de artigos em provas (raio X) e jurisprudências</p></div></div>
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:square-play}}</div><div><h3>Videoaulas em blocos de 30 min</h3><p>Sempre direcionadas e atualizadas, com professores especialistas</p></div></div>
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:chart-column}}</div><div><h3>Funcionalidade de gestão de estudos</h3><p>Com as principais informações e dados sobre a sua preparação</p></div></div>
+    <div class="enap-saiba-item"><div class="enap-saiba-ico">{{I:timer}}</div><div><h3>Funcionalidade de gestão de tempo</h3><p>Para cronometrar as horas líquidas investidas em cada disciplina ou tema</p></div></div>
+    <div class="enap-saiba-item enap-saiba-vic"><div class="enap-saiba-ico enap-saiba-ico-vic"><img alt="vic.IA" src="/_next/static/media/logo-vic.89b80854.svg"/></div><div><h3>A Inteligência Artificial do VDE</h3><p>Treinada exclusivamente para responder todas as suas dúvidas jurídicas.</p></div></div>
+  </div>
+  <a href="#purchase-section" class="enap-saiba-cta" data-fechar>Quero entrar no VDE ENAP {{ICON_ARROW}}</a>
+  <button type="button" class="enap-fechar" data-fechar aria-label="Fechar">{{ICON_X}}</button>
+</div>
+
+<!-- ============ MENU (dropdowns do header + menu mobile) ============ -->
+<div class="enap-menu" id="enap-menu" hidden></div>
